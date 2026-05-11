@@ -1,19 +1,13 @@
-{event.isInvited && !event.hasRSVPed && (
-  <button>RSVP</button>
-)}
+# Unauthorized Event Discovery
 
-{event.isCreator && (
-  <button>Delete</button>
-)}{event.isInvited && !event.hasRSVPed && (
-  <button>RSVP</button>
-)}
+# Private Detail Disclosure
 
-{event.isCreator && (
-  <button>Delete</button>
-)}{event.isInvited && !event.hasRSVPed && (
-  <button>RSVP</button>
-)}
+# RSVP Gatekeeping Bypass
 
-{event.isCreator && (
-  <button>Delete</button>
-)}
+# Unauthorized Data Deletion
+
+# Misleading UI
+
+# Fixes Applied
+
+# Verification Results
